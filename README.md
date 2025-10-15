@@ -1,16 +1,19 @@
-# form_application
+# Flutter Counter App
 
-A new Flutter project.
+A simple **Flutter app** that demonstrates a counter which increments every time the user presses a button.
 
-## Getting Started
+## Features
+- Increment counter using a FloatingActionButton
+- Material Design theme with deep purple color scheme
+- Uses `StatefulWidget` and `setState` for state management
 
-This project is a starting point for a Flutter application.
+## Screenshots
+<img width="200" height="405" alt="image" src="https://github.com/user-attachments/assets/6fff0172-88ca-4beb-bffa-c63166005785" />
 
-A few resources to get you started if this is your first Flutter project:
+### Prerequisites
+- Flutter SDK installed
+- A device or emulator to run the app
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Clone the App
+```bash
+git clone https://github.com/aman007j/Flutter-Counter-App.git
